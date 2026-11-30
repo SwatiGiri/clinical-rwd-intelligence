@@ -1,0 +1,1000 @@
+{"note_id": "SYN-0001", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0002", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0003", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0004", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0005", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0006", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0007", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0008", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0009", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0010", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0011", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0012", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0013", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0014", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0015", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0016", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0017", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0018", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0019", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0020", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0021", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0022", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0023", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0024", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0025", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0026", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0027", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0028", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0029", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0030", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0031", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0032", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0033", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0034", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0035", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0036", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0037", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0038", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0039", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0040", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0041", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0042", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0043", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0044", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0045", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0046", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0047", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0048", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0049", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0050", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0051", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0052", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0053", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0054", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0055", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0056", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0057", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0058", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0059", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0060", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0061", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0062", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0063", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0064", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0065", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0066", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0067", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0068", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0069", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0070", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0071", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0072", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0073", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0074", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0075", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0076", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0077", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0078", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0079", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0080", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0081", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0082", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0083", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0084", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0085", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0086", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0087", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0088", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0089", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0090", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0091", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0092", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0093", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0094", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0095", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0096", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0097", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0098", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0099", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0100", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0101", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0102", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0103", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0104", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0105", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0106", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0107", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0108", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0109", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0110", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0111", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0112", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0113", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0114", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0115", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0116", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0117", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0118", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0119", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0120", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0121", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0122", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0123", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0124", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0125", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0126", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0127", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0128", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0129", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0130", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0131", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0132", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0133", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0134", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0135", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0136", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0137", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0138", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0139", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0140", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0141", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0142", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0143", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0144", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0145", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0146", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0147", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0148", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0149", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0150", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0151", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0152", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0153", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0154", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0155", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0156", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0157", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0158", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0159", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0160", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0161", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0162", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0163", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0164", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0165", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0166", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0167", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0168", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0169", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0170", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0171", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0172", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0173", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0174", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0175", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0176", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0177", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0178", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0179", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0180", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0181", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0182", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0183", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0184", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0185", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0186", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0187", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0188", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0189", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0190", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0191", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0192", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0193", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0194", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0195", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0196", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0197", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0198", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0199", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0200", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0201", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0202", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0203", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0204", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0205", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0206", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0207", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0208", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0209", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0210", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0211", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0212", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0213", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0214", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0215", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0216", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0217", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0218", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0219", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0220", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0221", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0222", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0223", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0224", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0225", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0226", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0227", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0228", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0229", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0230", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0231", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0232", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0233", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0234", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0235", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0236", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0237", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0238", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0239", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0240", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0241", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0242", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0243", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0244", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0245", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0246", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0247", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0248", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0249", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0250", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0251", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0252", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0253", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0254", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0255", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0256", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0257", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0258", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0259", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0260", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0261", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0262", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0263", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0264", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0265", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0266", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0267", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0268", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0269", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0270", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0271", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0272", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0273", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0274", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0275", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0276", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0277", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0278", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0279", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0280", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0281", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0282", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0283", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0284", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0285", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0286", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0287", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0288", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0289", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0290", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0291", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0292", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0293", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0294", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0295", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0296", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0297", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0298", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0299", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0300", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0301", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0302", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0303", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0304", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0305", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0306", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0307", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0308", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0309", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0310", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0311", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0312", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0313", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0314", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0315", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0316", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0317", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0318", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0319", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0320", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0321", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0322", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0323", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0324", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0325", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0326", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0327", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0328", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0329", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0330", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0331", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0332", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0333", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0334", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0335", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0336", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0337", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0338", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0339", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0340", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0341", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0342", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0343", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0344", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0345", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0346", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0347", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0348", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0349", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0350", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0351", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0352", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0353", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0354", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0355", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0356", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0357", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0358", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0359", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0360", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0361", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0362", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0363", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0364", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0365", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0366", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0367", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0368", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0369", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0370", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0371", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0372", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0373", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0374", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0375", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0376", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0377", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0378", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0379", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0380", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0381", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0382", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0383", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0384", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0385", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0386", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0387", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0388", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0389", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0390", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0391", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0392", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0393", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0394", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0395", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0396", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0397", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0398", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0399", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0400", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0401", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0402", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0403", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0404", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0405", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0406", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0407", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0408", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0409", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0410", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0411", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0412", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0413", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0414", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0415", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0416", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0417", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0418", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0419", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0420", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0421", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0422", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0423", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0424", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0425", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0426", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0427", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0428", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0429", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0430", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0431", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0432", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0433", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0434", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0435", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0436", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0437", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0438", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0439", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0440", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0441", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0442", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0443", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0444", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0445", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0446", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0447", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0448", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0449", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0450", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0451", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0452", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0453", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0454", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0455", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0456", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0457", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0458", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0459", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0460", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0461", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0462", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0463", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0464", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0465", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0466", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0467", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0468", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0469", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0470", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0471", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0472", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0473", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0474", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0475", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0476", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0477", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0478", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0479", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0480", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0481", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0482", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0483", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0484", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0485", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0486", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0487", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0488", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0489", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0490", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0491", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0492", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0493", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0494", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0495", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0496", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0497", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0498", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0499", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0500", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0501", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0502", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0503", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0504", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0505", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0506", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0507", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0508", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0509", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0510", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0511", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0512", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0513", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0514", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0515", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0516", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0517", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0518", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0519", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0520", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0521", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0522", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0523", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0524", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0525", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0526", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0527", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0528", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0529", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0530", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0531", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0532", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0533", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0534", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0535", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0536", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0537", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0538", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0539", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0540", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0541", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0542", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0543", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0544", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0545", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0546", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0547", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0548", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0549", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0550", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0551", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0552", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0553", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0554", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0555", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0556", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0557", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0558", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0559", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0560", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0561", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0562", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0563", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0564", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0565", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0566", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0567", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0568", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0569", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0570", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0571", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0572", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0573", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0574", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0575", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0576", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0577", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0578", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0579", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0580", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0581", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0582", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0583", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0584", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0585", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0586", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0587", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0588", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0589", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0590", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0591", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0592", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0593", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0594", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0595", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0596", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0597", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0598", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0599", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0600", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0601", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0602", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0603", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0604", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0605", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0606", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0607", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0608", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0609", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0610", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0611", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0612", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0613", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0614", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0615", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0616", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0617", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0618", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0619", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0620", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0621", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0622", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0623", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0624", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0625", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0626", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0627", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0628", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0629", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0630", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0631", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0632", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0633", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0634", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0635", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0636", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0637", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0638", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0639", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0640", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0641", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0642", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0643", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0644", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0645", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0646", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0647", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0648", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0649", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0650", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0651", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0652", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0653", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0654", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0655", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0656", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0657", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0658", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0659", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0660", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0661", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0662", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0663", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0664", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0665", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0666", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0667", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0668", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0669", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0670", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0671", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0672", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0673", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0674", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0675", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0676", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0677", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0678", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0679", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0680", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0681", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0682", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0683", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0684", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0685", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0686", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0687", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0688", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0689", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0690", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0691", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0692", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0693", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0694", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0695", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0696", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0697", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0698", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0699", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0700", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0701", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0702", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0703", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0704", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0705", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0706", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0707", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0708", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0709", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0710", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0711", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0712", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0713", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0714", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0715", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0716", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0717", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0718", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0719", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0720", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0721", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0722", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0723", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0724", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0725", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0726", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0727", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0728", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0729", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0730", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0731", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0732", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0733", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0734", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0735", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0736", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0737", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0738", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0739", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0740", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0741", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0742", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0743", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0744", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0745", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0746", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0747", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0748", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0749", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0750", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0751", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0752", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0753", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0754", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0755", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0756", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0757", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0758", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0759", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0760", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0761", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0762", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0763", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0764", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0765", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0766", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0767", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0768", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0769", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0770", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0771", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0772", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0773", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0774", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0775", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0776", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0777", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0778", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0779", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0780", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0781", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0782", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0783", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0784", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0785", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0786", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0787", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0788", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0789", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0790", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0791", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0792", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0793", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0794", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0795", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0796", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0797", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0798", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0799", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0800", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0801", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0802", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0803", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0804", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0805", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0806", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0807", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0808", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0809", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0810", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0811", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0812", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0813", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0814", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0815", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0816", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0817", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0818", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0819", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0820", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0821", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0822", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0823", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0824", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0825", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0826", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0827", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0828", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0829", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0830", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0831", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0832", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0833", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0834", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0835", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0836", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0837", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0838", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0839", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0840", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0841", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0842", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0843", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0844", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0845", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0846", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0847", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0848", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0849", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0850", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0851", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0852", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0853", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0854", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0855", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0856", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0857", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0858", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0859", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0860", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0861", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0862", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0863", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0864", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0865", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0866", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0867", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0868", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0869", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0870", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0871", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0872", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0873", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0874", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0875", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0876", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0877", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0878", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0879", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0880", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0881", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0882", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0883", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0884", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0885", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0886", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0887", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0888", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0889", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0890", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0891", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0892", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0893", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0894", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0895", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0896", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0897", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0898", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0899", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0900", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0901", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0902", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0903", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0904", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0905", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0906", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0907", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0908", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0909", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0910", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0911", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0912", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0913", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0914", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0915", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0916", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0917", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0918", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0919", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0920", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0921", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0922", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0923", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0924", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0925", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0926", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0927", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0928", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0929", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0930", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0931", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0932", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0933", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0934", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0935", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0936", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0937", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0938", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0939", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0940", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0941", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0942", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0943", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0944", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0945", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0946", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0947", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0948", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0949", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0950", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0951", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0952", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0953", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0954", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0955", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0956", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0957", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0958", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0959", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0960", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0961", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0962", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0963", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0964", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0965", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0966", "facts": [{"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0967", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0968", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0969", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0970", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0971", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0972", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0973", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0974", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0975", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0976", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0977", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0978", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0979", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}]}
+{"note_id": "SYN-0980", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0981", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0982", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0983", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0984", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0985", "facts": [{"concept": "fatigue", "assertion": "present", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0986", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0987", "facts": [{"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0988", "facts": [{"concept": "anemia", "assertion": "present", "temporality": "historical"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0989", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0990", "facts": [{"concept": "shortness of breath", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0991", "facts": [{"concept": "anemia", "assertion": "uncertain", "temporality": "current"}, {"concept": "dizziness", "assertion": "present", "temporality": "current"}, {"concept": "chest pain", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0992", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0993", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0994", "facts": [{"concept": "chest pain", "assertion": "absent", "temporality": "current"}, {"concept": "shortness of breath", "assertion": "absent", "temporality": "current"}, {"concept": "dizziness", "assertion": "absent", "temporality": "current"}, {"concept": "fatigue", "assertion": "uncertain", "temporality": "current"}]}
+{"note_id": "SYN-0995", "facts": [{"concept": "type 2 diabetes", "assertion": "present", "temporality": "current"}, {"concept": "fatigue", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0996", "facts": [{"concept": "chest pain", "assertion": "present", "temporality": "historical"}]}
+{"note_id": "SYN-0997", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}, {"concept": "fatigue", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-0998", "facts": [{"concept": "anemia", "assertion": "absent", "temporality": "historical"}]}
+{"note_id": "SYN-0999", "facts": [{"concept": "fatigue", "assertion": "absent", "temporality": "current"}, {"concept": "anemia", "assertion": "absent", "temporality": "current"}]}
+{"note_id": "SYN-1000", "facts": [{"concept": "type 2 diabetes", "assertion": "uncertain", "temporality": "current"}]}

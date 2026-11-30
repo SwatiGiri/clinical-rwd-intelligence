@@ -1,4 +1,1000 @@
-{"note_id":"SYN-001","text":"Patient reports fatigue and dizziness for three days. Denies chest pain."}
-{"note_id":"SYN-002","text":"History of anemia, now resolved. No shortness of breath today."}
-{"note_id":"SYN-003","text":"Possible type 2 diabetes; follow-up testing is planned. Patient reports no fatigue."}
-{"note_id":"SYN-004","text":"Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0001", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0002", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0003", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0004", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0005", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0006", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0007", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0008", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0009", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0010", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0011", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0012", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0013", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0014", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0015", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0016", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0017", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0018", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0019", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0020", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0021", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0022", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0023", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0024", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0025", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0026", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0027", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0028", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0029", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0030", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0031", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0032", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0033", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0034", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0035", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0036", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0037", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0038", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0039", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0040", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0041", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0042", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0043", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0044", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0045", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0046", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0047", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0048", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0049", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0050", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0051", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0052", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0053", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0054", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0055", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0056", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0057", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0058", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0059", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0060", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0061", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0062", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0063", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0064", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0065", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0066", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0067", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0068", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0069", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0070", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0071", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0072", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0073", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0074", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0075", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0076", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0077", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0078", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0079", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0080", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0081", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0082", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0083", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0084", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0085", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0086", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0087", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0088", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0089", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0090", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0091", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0092", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0093", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0094", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0095", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0096", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0097", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0098", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0099", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0100", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0101", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0102", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0103", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0104", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0105", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0106", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0107", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0108", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0109", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0110", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0111", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0112", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0113", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0114", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0115", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0116", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0117", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0118", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0119", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0120", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0121", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0122", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0123", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0124", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0125", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0126", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0127", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0128", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0129", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0130", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0131", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0132", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0133", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0134", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0135", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0136", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0137", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0138", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0139", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0140", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0141", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0142", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0143", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0144", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0145", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0146", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0147", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0148", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0149", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0150", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0151", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0152", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0153", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0154", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0155", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0156", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0157", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0158", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0159", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0160", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0161", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0162", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0163", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0164", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0165", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0166", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0167", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0168", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0169", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0170", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0171", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0172", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0173", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0174", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0175", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0176", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0177", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0178", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0179", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0180", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0181", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0182", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0183", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0184", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0185", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0186", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0187", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0188", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0189", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0190", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0191", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0192", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0193", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0194", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0195", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0196", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0197", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0198", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0199", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0200", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0201", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0202", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0203", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0204", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0205", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0206", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0207", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0208", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0209", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0210", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0211", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0212", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0213", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0214", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0215", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0216", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0217", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0218", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0219", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0220", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0221", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0222", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0223", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0224", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0225", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0226", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0227", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0228", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0229", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0230", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0231", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0232", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0233", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0234", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0235", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0236", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0237", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0238", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0239", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0240", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0241", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0242", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0243", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0244", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0245", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0246", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0247", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0248", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0249", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0250", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0251", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0252", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0253", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0254", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0255", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0256", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0257", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0258", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0259", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0260", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0261", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0262", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0263", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0264", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0265", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0266", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0267", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0268", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0269", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0270", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0271", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0272", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0273", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0274", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0275", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0276", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0277", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0278", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0279", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0280", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0281", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0282", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0283", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0284", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0285", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0286", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0287", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0288", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0289", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0290", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0291", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0292", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0293", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0294", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0295", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0296", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0297", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0298", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0299", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0300", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0301", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0302", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0303", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0304", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0305", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0306", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0307", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0308", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0309", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0310", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0311", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0312", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0313", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0314", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0315", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0316", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0317", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0318", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0319", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0320", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0321", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0322", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0323", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0324", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0325", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0326", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0327", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0328", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0329", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0330", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0331", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0332", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0333", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0334", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0335", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0336", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0337", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0338", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0339", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0340", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0341", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0342", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0343", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0344", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0345", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0346", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0347", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0348", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0349", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0350", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0351", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0352", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0353", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0354", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0355", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0356", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0357", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0358", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0359", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0360", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0361", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0362", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0363", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0364", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0365", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0366", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0367", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0368", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0369", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0370", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0371", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0372", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0373", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0374", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0375", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0376", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0377", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0378", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0379", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0380", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0381", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0382", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0383", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0384", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0385", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0386", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0387", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0388", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0389", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0390", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0391", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0392", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0393", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0394", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0395", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0396", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0397", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0398", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0399", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0400", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0401", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0402", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0403", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0404", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0405", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0406", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0407", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0408", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0409", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0410", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0411", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0412", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0413", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0414", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0415", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0416", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0417", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0418", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0419", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0420", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0421", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0422", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0423", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0424", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0425", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0426", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0427", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0428", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0429", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0430", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0431", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0432", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0433", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0434", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0435", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0436", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0437", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0438", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0439", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0440", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0441", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0442", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0443", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0444", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0445", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0446", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0447", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0448", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0449", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0450", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0451", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0452", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0453", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0454", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0455", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0456", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0457", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0458", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0459", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0460", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0461", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0462", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0463", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0464", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0465", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0466", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0467", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0468", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0469", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0470", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0471", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0472", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0473", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0474", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0475", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0476", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0477", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0478", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0479", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0480", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0481", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0482", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0483", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0484", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0485", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0486", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0487", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0488", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0489", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0490", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0491", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0492", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0493", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0494", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0495", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0496", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0497", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0498", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0499", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0500", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0501", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0502", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0503", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0504", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0505", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0506", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0507", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0508", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0509", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0510", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0511", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0512", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0513", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0514", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0515", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0516", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0517", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0518", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0519", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0520", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0521", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0522", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0523", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0524", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0525", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0526", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0527", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0528", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0529", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0530", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0531", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0532", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0533", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0534", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0535", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0536", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0537", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0538", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0539", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0540", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0541", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0542", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0543", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0544", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0545", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0546", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0547", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0548", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0549", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0550", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0551", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0552", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0553", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0554", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0555", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0556", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0557", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0558", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0559", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0560", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0561", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0562", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0563", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0564", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0565", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0566", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0567", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0568", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0569", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0570", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0571", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0572", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0573", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0574", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0575", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0576", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0577", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0578", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0579", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0580", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0581", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0582", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0583", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0584", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0585", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0586", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0587", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0588", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0589", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0590", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0591", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0592", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0593", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0594", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0595", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0596", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0597", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0598", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0599", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0600", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0601", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0602", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0603", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0604", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0605", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0606", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0607", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0608", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0609", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0610", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0611", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0612", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0613", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0614", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0615", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0616", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0617", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0618", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0619", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0620", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0621", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0622", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0623", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0624", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0625", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0626", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0627", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0628", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0629", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0630", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0631", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0632", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0633", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0634", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0635", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0636", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0637", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0638", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0639", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0640", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0641", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0642", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0643", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0644", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0645", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0646", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0647", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0648", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0649", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0650", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0651", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0652", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0653", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0654", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0655", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0656", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0657", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0658", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0659", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0660", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0661", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0662", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0663", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0664", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0665", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0666", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0667", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0668", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0669", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0670", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0671", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0672", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0673", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0674", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0675", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0676", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0677", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0678", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0679", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0680", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0681", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0682", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0683", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0684", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0685", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0686", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0687", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0688", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0689", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0690", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0691", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0692", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0693", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0694", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0695", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0696", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0697", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0698", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0699", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0700", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0701", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0702", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0703", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0704", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0705", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0706", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0707", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0708", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0709", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0710", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0711", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0712", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0713", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0714", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0715", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0716", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0717", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0718", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0719", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0720", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0721", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0722", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0723", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0724", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0725", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0726", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0727", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0728", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0729", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0730", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0731", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0732", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0733", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0734", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0735", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0736", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0737", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0738", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0739", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0740", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0741", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0742", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0743", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0744", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0745", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0746", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0747", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0748", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0749", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0750", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0751", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0752", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0753", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0754", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0755", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0756", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0757", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0758", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0759", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0760", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0761", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0762", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0763", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0764", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0765", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0766", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0767", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0768", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0769", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0770", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0771", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0772", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0773", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0774", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0775", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0776", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0777", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0778", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0779", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0780", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0781", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0782", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0783", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0784", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0785", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0786", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0787", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0788", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0789", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0790", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0791", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0792", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0793", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0794", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0795", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0796", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0797", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0798", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0799", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0800", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0801", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0802", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0803", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0804", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0805", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0806", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0807", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0808", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0809", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0810", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0811", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0812", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0813", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0814", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0815", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0816", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0817", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0818", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0819", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0820", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0821", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0822", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0823", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0824", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0825", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0826", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0827", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0828", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0829", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0830", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0831", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0832", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0833", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0834", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0835", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0836", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0837", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0838", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0839", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0840", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0841", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0842", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0843", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0844", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0845", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0846", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0847", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0848", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0849", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0850", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0851", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0852", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0853", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0854", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0855", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0856", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0857", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0858", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0859", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0860", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0861", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0862", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0863", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0864", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0865", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0866", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0867", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0868", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0869", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0870", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0871", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0872", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0873", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0874", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0875", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0876", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0877", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0878", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0879", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0880", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0881", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0882", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0883", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0884", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0885", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0886", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0887", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0888", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0889", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0890", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0891", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0892", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0893", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0894", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0895", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0896", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0897", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0898", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0899", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0900", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0901", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0902", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0903", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0904", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0905", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0906", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0907", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0908", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0909", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0910", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0911", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0912", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0913", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0914", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0915", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0916", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0917", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0918", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0919", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0920", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0921", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0922", "text": "Patient has a prior history of chest pain. Currently reports shortness of breath."}
+{"note_id": "SYN-0923", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0924", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0925", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0926", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0927", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0928", "text": "Type 2 diabetes is controlled. Patient reports no dyspnea."}
+{"note_id": "SYN-0929", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0930", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0931", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0932", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0933", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0934", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0935", "text": "History of chest pain in the past. Currently asymptomatic."}
+{"note_id": "SYN-0936", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0937", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0938", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0939", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0940", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0941", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0942", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0943", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0944", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0945", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-0946", "text": "Anemia is possible, although hemoglobin results are pending."}
+{"note_id": "SYN-0947", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0948", "text": "No fatigue, dizziness, or dyspnea are noted at this visit."}
+{"note_id": "SYN-0949", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0950", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0951", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0952", "text": "Patient reports fatigue and dizziness for three days. Denies chest pain."}
+{"note_id": "SYN-0953", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0954", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0955", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0956", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0957", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0958", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0959", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0960", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0961", "text": "Patient has active anemia and reports marked fatigue."}
+{"note_id": "SYN-0962", "text": "Previous type 2 diabetes mellitus, reportedly in remission."}
+{"note_id": "SYN-0963", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0964", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0965", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0966", "text": "The patient denies dizziness. Chest pain is absent as well."}
+{"note_id": "SYN-0967", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0968", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0969", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0970", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0971", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0972", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0973", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0974", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0975", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0976", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0977", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0978", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0979", "text": "Prior anemia, now resolved, with new onset dizziness today."}
+{"note_id": "SYN-0980", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0981", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0982", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0983", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0984", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0985", "text": "Patient reports fatigue. No evidence of anemia, dizziness, or dyspnea."}
+{"note_id": "SYN-0986", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0987", "text": "Patient does not report shortness of breath or fatigue."}
+{"note_id": "SYN-0988", "text": "History of anemia, now resolved. No shortness of breath today."}
+{"note_id": "SYN-0989", "text": "Currently nauseated and weak, without fatigue or dizziness."}
+{"note_id": "SYN-0990", "text": "Shortness of breath began yesterday. Denies chest pain and fatigue."}
+{"note_id": "SYN-0991", "text": "Possible anemia with pallor and dizziness; no chest pain."}
+{"note_id": "SYN-0992", "text": "Possible type 2 diabetes mellitus; follow-up testing is planned. Patient reports no fatigue."}
+{"note_id": "SYN-0993", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
+{"note_id": "SYN-0994", "text": "No chest pain, shortness of breath, or dizziness. Fatigue is uncertain."}
+{"note_id": "SYN-0995", "text": "T2DM is present and well controlled. History of fatigue."}
+{"note_id": "SYN-0996", "text": "Chest pain was previously present, but was resolved last year."}
+{"note_id": "SYN-0997", "text": "Question of T2DM; patient has not noticed fatigue or weight loss."}
+{"note_id": "SYN-0998", "text": "No known history of anemia or diabetes in the patient."}
+{"note_id": "SYN-0999", "text": "The patient is stable. Negative for fatigue and anemia today."}
+{"note_id": "SYN-1000", "text": "Suspected T2DM, but confirmatory laboratory testing is pending."}
