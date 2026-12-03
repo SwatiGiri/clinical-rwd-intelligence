@@ -15,6 +15,24 @@ python -m pytest -v
 
 The generator writes one JSONL per split to `data/processed/synthea/narratives/` and summary counts to `outputs/eda/narrative_report.json`. The validator reconciles each note against its source patient and encounter, compares the complete set of eligible facts, verifies every evidence span, and writes aggregate diagnostics to `outputs/eda/benchmark_validation.json`.
 
+## Data card and raw-source reproduction
+
+Use the previous-version 1K sample CSV archive from the official Synthea downloads page. The archive used for these results is stored locally as `synthea_1k.zip` and has SHA-256 `4194b18c11eaedcf0d5d5dd448d8ac9661f14381e2ef9f109215dc42266cd38a`. It contains 1,171 synthetic patient IDs. The source is available for research and other secondary uses under the terms described by Synthea. [Official Synthea downloads](https://synthetichealth.github.io/downloads.html)
+
+On a fresh clone, extract the matching archive under `data/raw/synthea/`. Build the upstream artifacts in this order:
+
+```bash
+python -m clinical_rwd.synthea
+python -m clinical_rwd.cleaning
+python -m clinical_rwd.integration
+python -m clinical_rwd.profiles
+python -m clinical_rwd.splitting
+python -m clinical_rwd.narrative
+python -m clinical_rwd.benchmark
+```
+
+The reference patient split manifest has SHA-256 `0fa119d03cb699a919df31ab86293c1907974edf4f255584b58815aa6ff620c4`. An existing experiment should reuse its saved manifest and split files. The benchmark supports synthetic text extraction studies. Demographic fidelity, disease-level balance, and clinical validity were not evaluated.
+
 ## Schema 1.0
 
 Each row contains `schema_version`, `example_id`, `patient_id`, `encounter_id`, `split`, `temporal_cutoff`, `generation_method`, `narrative`, and `reference_annotations`. The example ID joins the synthetic patient and encounter IDs with a colon. The temporal cutoff is the encounter end time, with the start time as a fallback. Event start times at or before that cutoff are eligible. The note contains no condition resolution or medication stop times.

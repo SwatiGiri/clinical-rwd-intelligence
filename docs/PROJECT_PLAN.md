@@ -35,11 +35,15 @@ Use synthetic data unless real-data access is explicitly authorized. Never commi
 - [x] Synthea ingestion, cleaning, temporal quarantine, and multi-table integration
 - [x] Longitudinal profiles and frozen patient-level train, validation, and test assignments
 - [x] Encounter narrative generation and full source/annotation validation
-- [ ] Independently reviewed challenge set
-- [ ] EXP-001 rule-based encounter extraction
-- [ ] EXP-002 and EXP-003 Claude zero-shot and few-shot extraction
-- [ ] EXP-004 pretrained open-weight model evaluation
-- [ ] EXP-005 parameter-efficient fine-tuning and comparison
-- [ ] EXP-006 judge agreement against independent reviewers
-- [ ] EXP-007 robustness, error analysis, and patient-level uncertainty estimates
-- [ ] Final report and model card based on completed experiments
+- [x] Draft challenge corpus and independent review protocol
+- [ ] Independent review and adjudication
+- [x] EXP-001 rule-based encounter extraction on validation
+- [x] EXP-002 and EXP-003 runner, prompt, and offline validation plans
+- [ ] Live EXP-002 and EXP-003 Claude comparison
+- [x] EXP-004 pretrained Qwen baseline on a fixed 24-patient validation pilot
+- [x] EXP-005 local QLoRA training and paired validation comparison
+- [x] EXP-006 judge runner and agreement metrics
+- [ ] Live judge run and independently reviewed ratings
+- [x] EXP-007 draft robustness run, error analysis, and paired patient bootstrap
+- [x] Pilot report, training plot, and adapter model card
+- [ ] Frozen held-out test comparison and final research report
