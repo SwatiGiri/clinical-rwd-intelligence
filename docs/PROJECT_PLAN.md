@@ -29,3 +29,17 @@
 
 ## Safeguards
 Use synthetic data unless real-data access is explicitly authorized. Never commit PHI or secrets. This is a research prototype, not a clinically validated system.
+
+## Encounter extraction research tracker
+
+- [x] Synthea ingestion, cleaning, temporal quarantine, and multi-table integration
+- [x] Longitudinal profiles and frozen patient-level train, validation, and test assignments
+- [x] Encounter narrative generation and full source/annotation validation
+- [ ] Independently reviewed challenge set
+- [ ] EXP-001 rule-based encounter extraction
+- [ ] EXP-002 and EXP-003 Claude zero-shot and few-shot extraction
+- [ ] EXP-004 pretrained open-weight model evaluation
+- [ ] EXP-005 parameter-efficient fine-tuning and comparison
+- [ ] EXP-006 judge agreement against independent reviewers
+- [ ] EXP-007 robustness, error analysis, and patient-level uncertainty estimates
+- [ ] Final report and model card based on completed experiments

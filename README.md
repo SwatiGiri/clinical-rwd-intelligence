@@ -25,3 +25,14 @@ On Windows, activate with `.venv\Scripts\activate`.
 
 ## Roadmap
 See [docs/PROJECT_PLAN.md](docs/PROJECT_PLAN.md) for gold-standard annotation, evaluation, robustness, model comparison, and FHIR/OMOP exploration.
+
+## Synthea encounter benchmark
+
+Generate and validate encounter narratives using the existing patient split files:
+
+```bash
+python -m clinical_rwd.narrative
+python -m clinical_rwd.benchmark
+```
+
+See the [benchmark schema and quality results](docs/BENCHMARK.md) for inputs, validation checks, and the observed overlap between patient splits.
