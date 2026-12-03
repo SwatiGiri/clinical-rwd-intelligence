@@ -98,3 +98,13 @@ python scripts/analyze_extraction_pilot.py data/synthetic_notes/encounter_challe
 ```
 
 See [draft challenge and independent review protocol](CHALLENGE_REVIEW.md) for labeling rules.
+
+To regenerate the comparison plot, add these arguments to the EXP-007 analysis command:
+
+```bash
+--evaluation-metrics outputs/experiments/exp-004/metrics.json \
+  outputs/experiments/exp-005/metrics.json \
+  outputs/experiments/exp-007-pretrained/metrics.json \
+  outputs/experiments/exp-007-adapter/metrics.json \
+--evaluation-figure docs/images/paired-evaluation.png
+```

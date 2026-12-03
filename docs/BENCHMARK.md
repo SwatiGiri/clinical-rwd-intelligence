@@ -31,7 +31,7 @@ python -m clinical_rwd.narrative
 python -m clinical_rwd.benchmark
 ```
 
-The reference patient split manifest has SHA-256 `0fa119d03cb699a919df31ab86293c1907974edf4f255584b58815aa6ff620c4`. An existing experiment should reuse its saved manifest and split files. The benchmark supports synthetic text extraction studies. Demographic fidelity, disease-level balance, and clinical validity were not evaluated.
+The reference patient split manifest has SHA-256 `0fa119d03cb699a919df31ab86293c1907974edf4f255584b58815aa6ff620c4`. A fresh run from the matching archive reproduced the split manifest, all three narrative files, and the generation report byte for byte. An existing experiment should reuse its saved manifest and split files. The benchmark supports synthetic text extraction studies. Demographic fidelity, disease-level balance, and clinical validity were not evaluated.
 
 ## Schema 1.0
 

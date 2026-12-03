@@ -85,6 +85,40 @@ def plot_loss(log_path: Path, output_path: Path) -> None:
     plt.close(fig)
 
 
+def plot_evaluation(metrics_paths: list[Path], output_path: Path) -> None:
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    reports = [json.loads(path.read_text())["all"] for path in metrics_paths]
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.4), layout="constrained", sharey=True)
+    for axis, (cohort, before, after) in zip(
+        axes,
+        [("Validation (24)", *reports[:2]), ("Draft challenge (12)", *reports[2:])],
+        strict=True,
+    ):
+        for offset, label, color, result in (
+            (-0.18, "Pretrained", "#536577", before),
+            (0.18, "QLoRA", "#A6532C", after),
+        ):
+            values = [result["strict"]["micro"]["f1"], result["structured_output_validity"]]
+            bars = axis.bar([offset, 1 + offset], values, width=0.35, label=label, color=color)
+            axis.bar_label(bars, fmt="%.2f", padding=3, fontsize=8)
+        axis.set(
+            title=cohort,
+            ylim=(0, 1.15),
+            xticks=[0, 1],
+            xticklabels=["Strict micro-F1", "Valid output rate"],
+        )
+        axis.grid(axis="y", alpha=0.25)
+        axis.set_axisbelow(True)
+    axes[1].legend(frameon=False, loc="upper left")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(output_path, dpi=180)
+    plt.close(fig)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("references", type=Path)
@@ -92,12 +126,18 @@ def main() -> None:
     parser.add_argument("adapted", type=Path)
     parser.add_argument("--training-log", type=Path)
     parser.add_argument("--figure", type=Path)
+    parser.add_argument("--evaluation-metrics", type=Path, nargs=4, metavar="METRICS")
+    parser.add_argument("--evaluation-figure", type=Path)
     args = parser.parse_args()
     if bool(args.training_log) != bool(args.figure):
         parser.error("provide both --training-log and --figure")
+    if bool(args.evaluation_metrics) != bool(args.evaluation_figure):
+        parser.error("provide both --evaluation-metrics and --evaluation-figure")
     report = patient_comparison(args.references, args.pretrained, args.adapted)
     if args.training_log:
         plot_loss(args.training_log, args.figure)
+    if args.evaluation_metrics:
+        plot_evaluation(args.evaluation_metrics, args.evaluation_figure)
     print(json.dumps(report, indent=2))
 
 

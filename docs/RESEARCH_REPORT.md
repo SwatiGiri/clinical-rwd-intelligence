@@ -29,6 +29,8 @@ EXP-001 directly reuses the generator's sentence template grammar. EXP-004 and E
 - **Draft challenge, 12 notes.** Pretrained strict micro-F1 was 0.000 with 0/12 valid. The adapter returned 10/12 valid responses and reached 0.356 F1, 0.296 precision, 0.444 recall, and 0.222 grounding. The paired bootstrap interval for the F1 difference was [0.194, 0.531]. This interval describes resampling of the constructed cases only.
 - **Training.** Completion validation loss was 0.597 at the initial evaluation, 0.005 at step 96, and 0.011 at step 192. The reported extraction metrics use the final step-192 checkpoint.
 
+![Strict micro-F1 and output validity for paired validation and draft challenge](images/paired-evaluation.png)
+
 ![Training and validation completion loss by optimizer step](images/qlora-loss.png)
 
 ## Error analysis
