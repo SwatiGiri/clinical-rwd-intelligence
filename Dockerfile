@@ -5,4 +5,5 @@ COPY pyproject.toml README.md ./
 COPY src ./src
 RUN python -m pip install --no-cache-dir .
 COPY data/synthetic_notes ./data/synthetic_notes
-CMD ["clinical-rwd", "--help"]
+ENTRYPOINT ["clinical-rwd"]
+CMD ["--help"]
