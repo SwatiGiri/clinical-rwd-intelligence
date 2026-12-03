@@ -62,9 +62,9 @@ class BenchmarkExample(BenchmarkModel):
     example_id: NonBlank
     patient_id: NonBlank
     encounter_id: NonBlank
-    split: Literal["train", "validation", "test"]
+    split: Literal["train", "validation", "test", "challenge"]
     temporal_cutoff: NonBlank
-    generation_method: Literal["template_v1"]
+    generation_method: Literal["template_v1", "manual_challenge_v1"]
     narrative: NonBlank
     reference_annotations: References
 
@@ -176,9 +176,7 @@ def split_statistics(examples: list[BenchmarkExample], source_patients: int) -> 
             for category, coverage in concepts.items()
         },
         "narrative_characters": distribution([len(example.narrative) for example in examples]),
-        "whitespace_tokens": distribution(
-            [len(example.narrative.split()) for example in examples]
-        ),
+        "whitespace_tokens": distribution([len(example.narrative.split()) for example in examples]),
     }
 
 
@@ -198,7 +196,11 @@ def validate_benchmark(splits_dir: Path, narratives_dir: Path) -> dict:
             identity = f"{example.patient_id}:{example.encounter_id}"
             if example.example_id != identity or identity in seen_ids:
                 raise ValueError(f"{identity}: invalid or duplicate example identifier")
-            if assignments.get(example.patient_id) != split or example.split != split:
+            if (
+                assignments.get(example.patient_id) != split
+                or example.split != split
+                or example.generation_method != "template_v1"
+            ):
                 raise ValueError(f"{identity}: example violates the patient split manifest")
             seen_ids.add(identity)
             by_patient[example.patient_id][example.encounter_id] = example
