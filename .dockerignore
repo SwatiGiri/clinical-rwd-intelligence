@@ -1,0 +1,10 @@
+**
+!pyproject.toml
+!README.md
+!src/
+!src/**
+!data/
+!data/synthetic_notes/
+!data/synthetic_notes/*.jsonl
+**/__pycache__
+**/*.pyc
